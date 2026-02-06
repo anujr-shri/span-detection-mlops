@@ -90,8 +90,8 @@ def main():
         pre_process_dir = os.path.join("./data", "processed")
         os.makedirs(pre_process_dir, exist_ok=True)
 
-        train_data_trans.to_csv(os.path.join(pre_process_dir, "train"))
-        test_data_trans.to_csv(os.path.join(pre_process_dir, "test"))
+        train_data_trans.to_csv(os.path.join(pre_process_dir, "train.csv"))
+        test_data_trans.to_csv(os.path.join(pre_process_dir, "test.csv"))
 
         logger.info("Sucessfully Save the Data in data preocessed folder")
     except KeyError as e:

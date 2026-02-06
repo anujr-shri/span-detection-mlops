@@ -1,0 +1,9 @@
+2026-02-07 02:39:47,268 - feature_engineering - ERROR - Unexpected error occurred while loading the data: [Errno 2] No such file or directory: './data/interim/train_processed.csv'
+2026-02-07 02:39:47,268 - feature_engineering - ERROR - Failed to complete the feature engineering process: [Errno 2] No such file or directory: './data/interim/train_processed.csv'
+2026-02-07 02:40:51,821 - feature_engineering - ERROR - Unexpected error occurred while loading the data: [Errno 2] No such file or directory: './data/processed/train.csv'
+2026-02-07 02:40:51,822 - feature_engineering - ERROR - Failed to complete the feature engineering process: [Errno 2] No such file or directory: './data/processed/train.csv'
+2026-02-07 02:42:19,853 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/processed/train.csv
+2026-02-07 02:42:19,872 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/processed/test.csv
+2026-02-07 02:42:19,888 - feature_engineering - DEBUG - tfidf applied and data transformed
+2026-02-07 02:42:19,894 - feature_engineering - DEBUG - Data saved to ./data\processed1\train.csv
+2026-02-07 02:42:19,897 - feature_engineering - DEBUG - Data saved to ./data\processed1\test.csv
