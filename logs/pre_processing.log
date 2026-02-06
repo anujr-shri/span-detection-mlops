@@ -1,0 +1,62 @@
+2026-02-07 02:23:25,114 - Data Preprocessing - INFO - Sucessfully loaded the data from data dir
+2026-02-07 02:23:25,122 - Data Preprocessing - INFO - Sucessfully Encoded the target Coloumn
+2026-02-07 02:23:25,122 - Data Preprocessing - ERROR - Unexpected Error Occured : 'DataFrame' object has no attribute 'drop_duplicate'
+2026-02-07 02:23:25,122 - Data Preprocessing - ERROR - Unexpected Error Occured: 'DataFrame' object has no attribute 'drop_duplicate'
+2026-02-07 02:24:12,221 - Data Preprocessing - INFO - Sucessfully loaded the data from data dir
+2026-02-07 02:24:12,230 - Data Preprocessing - INFO - Sucessfully Encoded the target Coloumn
+2026-02-07 02:24:12,237 - Data Preprocessing - INFO - Remove the duplicate from df
+2026-02-07 02:24:12,240 - Data Preprocessing - ERROR - Unexpected Error Occured : 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\anuj1/nltk_data'
+    - 'D:\\Python Dev\\nltk_data'
+    - 'D:\\Python Dev\\share\\nltk_data'
+    - 'D:\\Python Dev\\lib\\nltk_data'
+    - 'C:\\Users\\anuj1\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-02-07 02:24:12,240 - Data Preprocessing - ERROR - Unexpected Error Occured: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\anuj1/nltk_data'
+    - 'D:\\Python Dev\\nltk_data'
+    - 'D:\\Python Dev\\share\\nltk_data'
+    - 'D:\\Python Dev\\lib\\nltk_data'
+    - 'C:\\Users\\anuj1\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-02-07 02:25:38,813 - Data Preprocessing - INFO - Sucessfully loaded the data from data dir
+2026-02-07 02:25:38,819 - Data Preprocessing - INFO - Sucessfully Encoded the target Coloumn
+2026-02-07 02:25:38,821 - Data Preprocessing - INFO - Remove the duplicate from df
+2026-02-07 02:25:39,707 - Data Preprocessing - INFO - Tranform the text in text coloumn
+2026-02-07 02:25:39,709 - Data Preprocessing - INFO - Sucessfully Encoded the target Coloumn
+2026-02-07 02:25:39,711 - Data Preprocessing - INFO - Remove the duplicate from df
+2026-02-07 02:25:39,920 - Data Preprocessing - INFO - Tranform the text in text coloumn
+2026-02-07 02:25:39,921 - Data Preprocessing - INFO - Sucessfully Tranform and Preprocess The Data
+2026-02-07 02:25:39,928 - Data Preprocessing - INFO - Sucessfully Save the Data in data preocessed folder

@@ -1,0 +1,7 @@
+2026-02-06 01:47:37,618 - Data-ingestion - DEBUG - Data Sucessfully Loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
+2026-02-06 01:47:37,624 - Data-ingestion - DEBUG - Sucessfully Preprocess the Data yayayaa
+2026-02-06 01:47:37,626 - Data-ingestion - ERROR - Unexpected Error Occoured too many values to unpack (expected 2)
+2026-02-06 01:50:24,677 - Data-ingestion - DEBUG - Data Sucessfully Loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
+2026-02-06 01:50:24,679 - Data-ingestion - DEBUG - Sucessfully Preprocess the Data yayayaa
+2026-02-06 01:50:24,693 - Data-ingestion - DEBUG - Test and Train are saved to ./data
+2026-02-06 01:50:24,694 - Data-ingestion - DEBUG - Sucessfully Completed Data Ingestion Step
